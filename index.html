@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifeline</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+
+/* General Section */
+
+body {
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    background-color: #fcfcfc;
+    color: #333;
+}
+:root {
+    --main-red: #d32f2f;
+    --hover-red: #b71c1c;
+    --soft-white: #ffffff;
+    --text-dark: #333333;
+}
+
+/* Nav Bar Section */
+
+.nav-sec .navbar {
+    background-color: var(--soft-white);
+    padding: 15px 0;
+    transition: 0.3s ease-in-out;
+}
+.nav-sec .navbar-brand {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: var(--main-red);
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.5px;
+}
+.nav-sec .navbar-brand i {
+    margin-right: 10px;
+    font-size: 1.8rem;
+}
+.nav-sec .nav-link {
+    color: var(--text-dark);
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+.nav-sec .nav-link:hover {
+    color: var(--main-red);
+    transform: translateY(-2px);
+}
+.nav-sec .nav-link i {
+    font-size: 1.2rem;
+}
+.nav-sec .bi-person {
+    font-size: 1.5rem;
+    transition: 0.4s;
+}
+.nav-sec .navbar-brand:hover {
+    color: #333333;
+}
+
+/* Hero Section */
+
+.hero-sec {
+    padding: 80px 0;
+    background-color: #fcfcfc;
+}
+.hero-heading {
+    font-size: 50px;
+    font-weight: 800;
+    color: #333;
+}
+.hero-heading span {
+    color: var(--main-red);
+}
+.hero-text {
+    font-size: 18px;
+    color: #555;
+    margin: 20px 0;
+}
+.btn-red {
+    background-color: var(--main-red);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+}
+.btn-red:hover {
+    background-color: var(--hover-red);
+    color: white;
+}
+.btn-outline {
+    border: 2px solid var(--main-red);
+    color: var(--main-red);
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+    margin-left: 10px;
+}
+.btn-outline:hover {
+    background-color: var(--main-red);
+    color: white;
+}
+.hero-img {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Stock Section */
+
+.section-heading {
+    font-weight: 800;
+    color: #333;
+}
+.section-heading span {
+    color: var(--main-red);
+}
+.stock-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+.stock-card:hover {
+    border-color: var(--main-red);
+    transform: translateY(-5px);
+}
+.stock-card i {
+    font-size: 40px;
+    color: var(--main-red);
+    display: block;
+    margin-bottom: 10px;
+}
+.stock-card h3 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* Process Section */
+
+.process-box {
+    padding: 20px;
+}
+.process-box i {
+    font-size: 45px;
+    color: var(--main-red);
+}
+.process-box h4 {
+    margin-top: 15px;
+    font-weight: 700;
+}
+.process-box p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Footer Section */
+
+.footer-sec {
+    background-color: #1a1a1a;
+    color: #bbb;
+}
+.footer-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--main-red);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+.footer-brand i {
+    margin-right: 10px;
+}
+.footer-title {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.footer-links li {
+    margin-bottom: 10px;
+}
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.footer-links a:hover {
+    color: var(--main-red);
+}
+.contact-info li {
+    margin-bottom: 10px;
+}
+.contact-info i {
+    color: var(--main-red);
+    margin-right: 10px;
+}
+.social-links a {
+    color: white;
+    font-size: 20px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    color: var(--main-red);
+}
+.copyright {
+    font-size: 14px;
+}
+
+
+</style>
+
+</head>
+<body>
+    
+    <!-- Navbar Section -->
+
+<section class="nav-sec">
+     <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-heart"></i>Life-Line</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html"><i class="bi bi-house"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="donor.html">Be-A-Donor<i class="bi bi-droplet-fill"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="blood.html">Need-Blood<i class="bi bi-droplet-fill"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About-Us</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="about.html#cont">Contact</a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+</section>    
+
+<!-- Hero Section -->
+
+<section class="hero-sec">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-lg-6" data-aos="fade-right">
+                <h1 class="hero-heading">Be A <span>Lifeline</span> <br> Save Lives</h1>
+                <p class="hero-text">
+                    Your single donation can save up to three lives. Join our community of life savers today and make an impact.
+                </p>
+                <div class="btn-group">
+                    <a href="donor.html" class="btn-red">Donate Now</a>
+                    <a href="blood.html" class="btn-outline">Need Blood</a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 text-center" data-aos="zoom-in">
+                <img src="Assets/Images/Heroimage.jpg" class="hero-img" alt="blood donation">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Stock Section -->
+
+<section class="stock-sec py-5">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="section-heading">Blood Availability <span>Stock</span></h2>
+            <p class="text-muted">Current status of blood groups in our bank</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-6" data-aos="zoom-in">
+                <div class="stock-card">
+                    <i class="bi bi-droplet-fill"></i>
+                    <h3>A+</h3>
+                    <span class="status">Available</span>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+                <div class="stock-card">
+                    <i class="bi bi-droplet-fill"></i>
+                    <h3>B+</h3>
+                    <span class="status">Available</span>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+                <div class="stock-card">
+                    <i class="bi bi-droplet-fill"></i>
+                    <h3>O+</h3>
+                    <span class="status low">Low Stock</span>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+                <div class="stock-card">
+                    <i class="bi bi-droplet-fill"></i>
+                    <h3>AB+</h3>
+                    <span class="status">Available</span>
+                </div>
+            </div>
+            
+            </div>
+    </div>
+</section>
+
+<!-- Process Section -->
+
+<section class="process-sec py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="section-heading">How It <span>Works</span></h2>
+            <p class="text-muted">Simple steps to become a lifesaver</p>
+        </div>
+
+        <div class="row text-center g-4">
+            <div class="col-lg-4" data-aos="fade-up">
+                <div class="process-box">
+                    <i class="bi bi-pencil-square"></i>
+                    <h4>Registration</h4>
+                    <p>Register yourself as a donor by filling out a simple form.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="process-box">
+                    <i class="bi bi-heart-pulse"></i>
+                    <h4>Screening</h4>
+                    <p>A quick health check to ensure you are fit for donation.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="process-box">
+                    <i class="bi bi-droplet"></i>
+                    <h4>Donation</h4>
+                    <p>It takes only 15 minutes to save up to three lives.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer Section -->
+
+<footer class="footer-sec py-5">
+    <div class="container">
+        <div class="row g-4">
+            
+            <div class="col-lg-4 col-md-6">
+                <a class="footer-brand" href="#"><i class="bi bi-heart"></i>Life-Line</a>
+                <p class="mt-3">Saving lives through blood donation. Join our mission to ensure blood is available for everyone in need.</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h5 class="footer-title">Quick Links</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="donor.html">Be A Donor</a></li>
+                    <li><a href="blood.html">Need Blood</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6" id="cont">
+                <h5 class="footer-title">Contact Us</h5>
+                <ul class="list-unstyled contact-info">
+                    <li><i class="bi bi-geo-alt"></i> 123, Life-Line St, Chennai</li>
+                    <li><i class="bi bi-telephone"></i> +91 98765 43210</li>
+                    <li><i class="bi bi-envelope"></i> help@lifeline.com</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 text-lg-end">
+                <h5 class="footer-title">Available 24/7</h5>
+                <p>Emergency blood support is available at any time.</p>
+                <a href="blood.html" class="btn-red">Get Help Now</a>
+            </div>
+
+        </div>
+
+        <hr class="mt-5 mb-4">
+        
+        <div class="text-center">
+            <p class="copyright mb-0">&copy; 2026 Life-Line. Designed with ❤️ </p>
+        </div>
+    </div>
+</footer>
+
+
+<!-- Script Section -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init(
+    {
+        duration: 1200,
+        once: false,
+        easing: 'ease-in-out',
+    }
+  );
+</script>
+
+</body>
+</html>

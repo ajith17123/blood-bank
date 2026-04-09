@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifeline</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+
+/* General Section */
+
+body {
+    line-height: 1.6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    background-color: #fcfcfc;
+    color: #333;
+}
+:root {
+    --main-red: #d32f2f;
+    --hover-red: #b71c1c;
+    --soft-white: #ffffff;
+    --text-dark: #333333;
+}
+
+/* Nav Bar Section */
+
+.nav-sec .navbar {
+    background-color: var(--soft-white);
+    padding: 15px 0;
+    transition: 0.3s ease-in-out;
+}
+.nav-sec .navbar-brand {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: var(--main-red);
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.5px;
+}
+.nav-sec .navbar-brand i {
+    margin-right: 10px;
+    font-size: 1.8rem;
+}
+.nav-sec .nav-link {
+    color: var(--text-dark);
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+.nav-sec .nav-link:hover {
+    color: var(--main-red);
+    transform: translateY(-2px);
+}
+.nav-sec .nav-link i {
+    font-size: 1.2rem;
+}
+.nav-sec .bi-person {
+    font-size: 1.5rem;
+    transition: 0.4s;
+}
+.nav-sec .navbar-brand:hover {
+    color: #333333;
+}
+
+/* Footer Section */
+
+.footer-sec {
+    background-color: #1a1a1a;
+    color: #bbb;
+}
+.footer-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--main-red);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+.footer-brand i {
+    margin-right: 10px;
+}
+.footer-title {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.footer-links li {
+    margin-bottom: 10px;
+}
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.footer-links a:hover {
+    color: var(--main-red);
+}
+.contact-info li {
+    margin-bottom: 10px;
+}
+.contact-info i {
+    color: var(--main-red);
+    margin-right: 10px;
+}
+.social-links a {
+    color: white;
+    font-size: 20px;
+    margin-right: 15px;
+    transition: 0.3s;
+}
+.social-links a:hover {
+    color: var(--main-red);
+}
+.copyright {
+    font-size: 14px;
+}
+
+/* About Section */
+
+.span-w {
+    color: var(--main-red);
+}
+.lead {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    text-align: justify;
+    margin-top: 1.5rem;
+}
+
+/* Mission Section */
+
+.mission-card {
+    background: #fff;
+    border-radius: 15px;
+    transition: 0.4s ease;
+}
+.mission-card:hover {
+    transform: translateY(-10px);
+}
+.mission-card i {
+    font-size: 2.5rem;
+    color: var(--main-red);
+    display: block;
+}
+.mission-card h5 {
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+/* Contact Section */
+
+.contact-form-sec {
+    background-color: #f8f9fa;
+}
+.contact-form-sec .form-card {
+    background: #fff;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: left;
+}
+.btn-msge {
+    background-color: var(--main-red);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    width: 100%;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+.btn-msge:hover {
+    background-color: var(--hover-red);
+    letter-spacing: 1px;
+}
+
+/* Stats Section */
+
+.stats-sec h2 {
+    font-size: 2.8rem;
+}
+.stats-sec p {
+    font-weight: 500;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.stats-sec {
+    background-color: #d32f2f;
+    color: #bbb;
+}
+
+
+
+</style>
+
+</head>
+<body>
+    
+    <!-- Navbar Section -->
+
+<section class="nav-sec">
+     <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><i class="bi bi-heart"></i>Life-Line</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html"><i class="bi bi-house"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="donor.html">Be-A-Donor<i class="bi bi-droplet-fill"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="blood.html">Need-Blood<i class="bi bi-droplet-fill"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About-Us</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="about.html#cont">Contact</a>
+        </li>
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+</section>    
+
+<!-- About Section -->
+
+<section class="page-header py-5 text-center">
+    <div class="container" data-aos="fade-down">
+        <h2 class="section-heading">About <span class="span-w">Life-Line<i class="bi bi-droplet-fill"></i></span></h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <p class="lead text-muted">
+                    Life-Line is a dedicated platform built with a singular vision: to bridge the gap between voluntary blood donors and those in urgent medical need. We believe that no life should be lost due to the unavailability of blood. Our system streamlines the process of finding donors in your local area, making it faster and more efficient than traditional methods. Whether you are looking to save a life by donating or seeking help for a loved one, Life-Line provides a secure and transparent network for everyone. Together, we can build a community where help is just a click away.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mission Section -->
+
+<section class="mission-sec py-5">
+    <div class="container">
+        <div class="row g-4 text-center">
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="mission-card p-4">
+                    <i class="bi bi-shield-check mb-3"></i>
+                    <h5>Trusted Network</h5>
+                    <p>We verify our donors to ensure a safe and reliable blood supply chain.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="mission-card p-4">
+                    <i class="bi bi-clock-history mb-3"></i>
+                    <h5>24/7 Support</h5>
+                    <p>Our platform works around the clock to handle emergency blood requests.</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                <div class="mission-card p-4">
+                    <i class="bi bi-geo-alt mb-3"></i>
+                    <h5>Quick Response</h5>
+                    <p>Find donors in your specific city or locality within minutes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+
+<section class="contact-form-sec py-5" id="cont">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center" data-aos="fade-up">
+                <h2 class="section-heading mb-4">Get In <span class="span-w">Touch</span></h2>
+                <div class="form-card">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-control" placeholder="Your Full Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="name@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-msge">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+
+<section class="stats-sec py-5">
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-md-3 col-6">
+                <h2 class="fw-bold">1500+</h2>
+                <p>Happy Donors</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <h2 class="fw-bold">2500+</h2>
+                <p>Lives Saved</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <h2 class="fw-bold">50+</h2>
+                <p>Cities Covered</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <h2 class="fw-bold">100+</h2>
+                <p>Hospitals Linked</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Footer Section -->
+
+<footer class="footer-sec py-5">
+    <div class="container">
+        <div class="row g-4">
+            
+            <div class="col-lg-4 col-md-6">
+                <a class="footer-brand" href="#"><i class="bi bi-heart"></i>Life-Line</a>
+                <p class="mt-3">Saving lives through blood donation. Join our mission to ensure blood is available for everyone in need.</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h5 class="footer-title">Quick Links</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="donor.html">Be A Donor</a></li>
+                    <li><a href="blood.html">Need Blood</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6" id="cont">
+                <h5 class="footer-title">Contact Us</h5>
+                <ul class="list-unstyled contact-info">
+                    <li><i class="bi bi-geo-alt"></i> 123, Life-Line St, Chennai</li>
+                    <li><i class="bi bi-telephone"></i> +91 98765 43210</li>
+                    <li><i class="bi bi-envelope"></i> help@lifeline.com</li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 text-lg-end">
+                <h5 class="footer-title">Available 24/7</h5>
+                <p>Emergency blood support is available at any time.</p>
+                <a href="blood.html" class="btn-red">Get Help Now</a>
+            </div>
+
+        </div>
+
+        <hr class="mt-5 mb-4">
+        
+        <div class="text-center">
+            <p class="copyright mb-0">&copy; 2026 Life-Line. Designed with ❤️ </p>
+        </div>
+    </div>
+</footer>
+
+
+<!-- Script Section -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init(
+    {
+        duration: 1200,
+        once: false,
+        easing: 'ease-in-out',
+    }
+  );
+</script>
+
+</body>
+</html>
